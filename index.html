@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Plonge dans l'aventure scientifique de Port-Mystral ! Un roman jeunesse captivant mêlant mystère maritime, science et écologie.">
+    <meta name="theme-color" content="#E8A87C">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+    <title>Les Mystères de Port-Mystral - Roman Jeunesse Sci-Fi</title>
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-icon">🌊</span>
+                    <span class="logo-text">Port-Mystral</span>
+                </div>
+
+                <button class="menu-toggle" aria-label="Menu de navigation" id="menuToggle">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#hero">Accueil</a></li>
+                    <li><a href="#about">L'Histoire</a></li>
+                    <li><a href="#characters">Personnages</a></li>
+                    <li><a href="#extracts">Extraits</a></li>
+                    <li><a href="#quiz">Quiz</a></li>
+                    <li><a href="#parents">Parents</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Les Mystères de Port-Mystral</h1>
+                <p class="hero-tagline">Quand la mer cache des secrets que seule la science peut révéler...</p>
+                <div class="hero-image-placeholder">
+                    <img src="hero-image.jpg"
+                        alt="Vue panoramique de Port-Mystral avec son port mystérieux au coucher du soleil"
+                        class="hero-img">
+                </div>
+                <div class="hero-cta">
+                    <button class="btn btn-primary">Découvre l'aventure</button>
+                    <button class="btn btn-secondary">Lire un extrait</button>
+                </div>
+            </div>
+            <div class="hero-wave"></div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">Une Aventure Scientifique Palpitante</h2>
+                <div class="about-content">
+                    <div class="pitch-card">
+                        <p class="pitch-text">
+                            Dans le petit port de <strong>Port-Mystral</strong>, la mer cache un secret extraordinaire.
+                            Quand Léna, 12 ans, découvre une eau étrangement <em>épaisse</em> qui défie toutes les lois
+                            de la physique,
+                            elle s'associe à son ami Théo et au mystérieux Dr Archimède pour percer ce mystère.
+                            Entre expériences scientifiques, pollution marine et découvertes surprenantes,
+                            nos jeunes héros vont comprendre que la science peut sauver l'océan...
+                            mais seulement si on l'utilise avec sagesse ! 🔬🌊
+                        </p>
+                    </div>
+
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <span class="feature-icon">🔍</span>
+                            <h3>Mystère Maritime</h3>
+                            <p>Une énigme captivante au cœur de l'océan</p>
+                        </div>
+                        <div class="feature-card">
+                            <span class="feature-icon">🧪</span>
+                            <h3>Science Accessible</h3>
+                            <p>Découvre la physique et la chimie en t'amusant</p>
+                        </div>
+                        <div class="feature-card">
+                            <span class="feature-icon">🌍</span>
+                            <h3>Écologie</h3>
+                            <p>Apprends à protéger notre planète bleue</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Characters Section -->
+        <section id="characters" class="characters-section">
+            <div class="container">
+                <h2 class="section-title">Rencontre les Héros</h2>
+                <div class="characters-scroll">
+                    <div class="character-card">
+                        <div class="character-avatar">
+                            <img src="lena-avatar.jpg" alt="Portrait de Léna, jeune fille curieuse aux cheveux bruns">
+                        </div>
+                        <div class="character-info">
+                            <h3 class="character-name">Léna</h3>
+                            <p class="character-age">12 ans • La Curieuse</p>
+                            <p class="character-desc">
+                                <strong>Qualités :</strong> Observatrice, courageuse, passionnée de nature<br>
+                                <strong>Défauts :</strong> Parfois trop impulsive, déteste attendre<br>
+                                <strong>Arc :</strong> Apprend à allier son intuition à la rigueur scientifique
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="character-card">
+                        <div class="character-avatar">
+                            <img src="theo-avatar.jpg" alt="Portrait de Théo, garçon souriant avec des lunettes">
+                        </div>
+                        <div class="character-info">
+                            <h3 class="character-name">Théo</h3>
+                            <p class="character-age">13 ans • Le Scientifique</p>
+                            <p class="character-desc">
+                                <strong>Qualités :</strong> Méthodique, intelligent, loyal<br>
+                                <strong>Défauts :</strong> Trop prudent, doute de lui<br>
+                                <strong>Arc :</strong> Gagne confiance en ses capacités et ose prendre des risques
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="character-card">
+                        <div class="character-avatar">
+                            <img src="archimede-avatar.jpg" alt="Portrait du Dr Archimède, scientifique bienveillant">
+                        </div>
+                        <div class="character-info">
+                            <h3 class="character-name">Dr Archimède</h3>
+                            <p class="character-age">65 ans • Le Mentor</p>
+                            <p class="character-desc">
+                                <strong>Qualités :</strong> Sage, pédagogue, passionné<br>
+                                <strong>Défauts :</strong> Parfois trop mystérieux, vit dans ses pensées<br>
+                                <strong>Arc :</strong> Redécouvre la joie de partager son savoir avec la nouvelle
+                                génération
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extracts Section -->
+        <section id="extracts" class="extracts-section">
+            <div class="container">
+                <h2 class="section-title">Plonge dans l'Histoire</h2>
+
+                <div class="extract-toggle">
+                    <button class="toggle-btn active" data-extract="quai">📍 Extrait : Le Quai</button>
+                    <button class="toggle-btn" data-extract="atelier">🔬 Extrait : L'Atelier</button>
+                </div>
+
+                <div class="extract-container">
+                    <!-- Extract 1: Discovery at the Quay -->
+                    <div class="extract-content active" id="extract-quai">
+                        <div class="extract-card">
+                            <h3 class="extract-title">La Découverte de l'Eau Épaisse</h3>
+                            <div class="extract-text">
+                                <p>
+                                    Léna s'accroupit au bord du quai, intriguée. L'eau, ce matin-là, n'était pas comme
+                                    d'habitude.
+                                    Elle plongea sa main dans la mer et sentit immédiatement la différence.
+                                </p>
+                                <p>
+                                    « C'est... <mark class="highlight-word">visqueux</mark> ! » s'exclama-t-elle,
+                                    retirant sa main avec surprise.
+                                    L'eau glissait entre ses doigts comme du miel épais, laissant une pellicule étrange
+                                    sur sa peau.
+                                    Ce n'était pas de l'huile, ni de la vase. C'était l'eau elle-même qui avait changé
+                                    de <mark class="highlight-word">texture</mark>.
+                                </p>
+                                <p>
+                                    Théo s'approcha, ajustant ses lunettes. « Impossible, murmura-t-il. L'eau de mer a
+                                    une <mark class="highlight-word">viscosité</mark>
+                                    presque identique à l'eau douce. Elle ne peut pas devenir aussi épaisse
+                                    naturellement ! »
+                                </p>
+                                <p>
+                                    Mais sous leurs yeux, les vagues se déplaçaient au ralenti, comme si la mer
+                                    elle-même était fatiguée.
+                                    Les mouettes peinaient à plonger, rebondissant presque à la surface. Quelque chose
+                                    n'allait vraiment pas à Port-Mystral.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Extract 2: Scientific Explanation -->
+                    <div class="extract-content" id="extract-atelier">
+                        <div class="extract-card">
+                            <h3 class="extract-title">L'Explication du Dr Archimède</h3>
+                            <div class="extract-text">
+                                <p>
+                                    Dans l'atelier encombré du Dr Archimède, les enfants observaient l'échantillon d'eau
+                                    sous le microscope.
+                                    Le vieux scientifique ajusta les lentilles et sourit.
+                                </p>
+                                <p>
+                                    « Regardez bien, dit-il. Vous voyez ces longues chaînes ? Ce sont des <mark
+                                        class="highlight-word">polymères</mark>.
+                                    Des molécules géantes qui s'entrelacent comme des spaghettis. »
+                                </p>
+                                <p>
+                                    Léna fronça les sourcils. « Mais d'où viennent-ils ? »
+                                </p>
+                                <p>
+                                    « De la pollution, répondit le Dr Archimède gravement. Une usine en amont rejette
+                                    des produits chimiques.
+                                    Ces substances réagissent avec l'eau salée et créent ces polymères. C'est un
+                                    phénomène de <mark class="highlight-word">polymérisation</mark>
+                                    en chaîne. »
+                                </p>
+                                <p>
+                                    Théo comprit soudain. « Donc l'eau devient plus épaisse parce que ces polymères
+                                    augmentent sa viscosité !
+                                    C'est comme ajouter de la farine dans l'eau pour faire une pâte ! »
+                                </p>
+                                <p>
+                                    « Exactement, approuva le scientifique. Et si nous ne trouvons pas rapidement
+                                    comment <mark class="highlight-word">neutraliser</mark>
+                                    ces polymères, tout l'écosystème marin de Port-Mystral est en danger. »
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What You'll Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <h2 class="section-title">Ce Que Tu Vas Vivre</h2>
+                <div class="experience-grid">
+                    <div class="experience-card">
+                        <span class="exp-emoji">🎭</span>
+                        <h3>Suspense Haletant</h3>
+                        <p>Chaque chapitre te réserve une nouvelle découverte surprenante !</p>
+                    </div>
+                    <div class="experience-card">
+                        <span class="exp-emoji">💡</span>
+                        <h3>Apprendre en S'amusant</h3>
+                        <p>Découvre la science de manière ludique et passionnante</p>
+                    </div>
+                    <div class="experience-card">
+                        <span class="exp-emoji">🤝</span>
+                        <h3>Amitié et Courage</h3>
+                        <p>Suis des héros attachants qui grandissent ensemble</p>
+                    </div>
+                    <div class="experience-card">
+                        <span class="exp-emoji">🌊</span>
+                        <h3>Conscience Écologique</h3>
+                        <p>Comprends l'importance de protéger nos océans</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Quiz Section -->
+        <section id="quiz" class="quiz-section">
+            <div class="container">
+                <h2 class="section-title">Quel Héros de Port-Mystral Es-Tu ?</h2>
+                <div class="quiz-container">
+                    <div class="quiz-intro">
+                        <p>Réponds à ces 3 questions pour découvrir quel personnage te ressemble le plus !</p>
+                    </div>
+
+                    <div class="quiz-questions" id="quizQuestions">
+                        <!-- Question 1 -->
+                        <div class="quiz-question active" data-question="1">
+                            <h3 class="question-title">1. Face à un mystère, tu...</h3>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q1" value="lena">
+                                    <span>Fonces tête baissée pour enquêter immédiatement !</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q1" value="theo">
+                                    <span>Réfléchis d'abord et établis un plan méthodique</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q1" value="archimede">
+                                    <span>Cherches dans tes connaissances et livres</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 2 -->
+                        <div class="quiz-question" data-question="2">
+                            <h3 class="question-title">2. Ton outil préféré serait...</h3>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q2" value="lena">
+                                    <span>Des jumelles pour observer la nature</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q2" value="theo">
+                                    <span>Un microscope pour analyser en détail</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q2" value="archimede">
+                                    <span>Une bibliothèque remplie d'encyclopédies</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 3 -->
+                        <div class="quiz-question" data-question="3">
+                            <h3 class="question-title">3. Pour toi, la science c'est...</h3>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q3" value="lena">
+                                    <span>Une aventure excitante pleine de découvertes</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q3" value="theo">
+                                    <span>Une méthode rigoureuse pour comprendre le monde</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q3" value="archimede">
+                                    <span>Une sagesse à transmettre aux générations futures</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-navigation">
+                        <button class="btn btn-secondary" id="quizPrev" disabled>Précédent</button>
+                        <button class="btn btn-primary" id="quizNext">Suivant</button>
+                        <button class="btn btn-primary" id="quizSubmit" style="display: none;">Voir mon
+                            résultat</button>
+                    </div>
+
+                    <div class="quiz-result" id="quizResult" style="display: none;">
+                        <div class="result-card">
+                            <h3 class="result-title" id="resultTitle"></h3>
+                            <div class="result-avatar" id="resultAvatar"></div>
+                            <p class="result-text" id="resultText"></p>
+                            <button class="btn btn-secondary" id="quizRestart">Refaire le quiz</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Poll Section -->
+        <section id="poll" class="poll-section">
+            <div class="container">
+                <h2 class="section-title">Ton Avis Compte !</h2>
+                <div class="poll-container">
+                    <div class="poll-question">
+                        <h3>Quel thème scientifique t'intéresse le plus ?</h3>
+                    </div>
+
+                    <div class="poll-options" id="pollOptions">
+                        <button class="poll-option" data-option="ocean">
+                            <span class="poll-icon">🌊</span>
+                            <span class="poll-label">Les océans et la vie marine</span>
+                            <div class="poll-bar">
+                                <div class="poll-fill" data-votes="0"></div>
+                            </div>
+                            <span class="poll-percentage">0%</span>
+                        </button>
+
+                        <button class="poll-option" data-option="chemistry">
+                            <span class="poll-icon">🧪</span>
+                            <span class="poll-label">La chimie et les expériences</span>
+                            <div class="poll-bar">
+                                <div class="poll-fill" data-votes="0"></div>
+                            </div>
+                            <span class="poll-percentage">0%</span>
+                        </button>
+
+                        <button class="poll-option" data-option="ecology">
+                            <span class="poll-icon">🌍</span>
+                            <span class="poll-label">L'écologie et l'environnement</span>
+                            <div class="poll-bar">
+                                <div class="poll-fill" data-votes="0"></div>
+                            </div>
+                            <span class="poll-percentage">0%</span>
+                        </button>
+
+                        <button class="poll-option" data-option="mystery">
+                            <span class="poll-icon">🔍</span>
+                            <span class="poll-label">Les enquêtes et mystères</span>
+                            <div class="poll-bar">
+                                <div class="poll-fill" data-votes="0"></div>
+                            </div>
+                            <span class="poll-percentage">0%</span>
+                        </button>
+                    </div>
+
+                    <p class="poll-thanks" id="pollThanks" style="display: none;">
+                        Merci pour ton vote ! 🎉
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Parents & Teachers Section -->
+        <section id="parents" class="parents-section">
+            <div class="container">
+                <h2 class="section-title">Parents & Enseignants</h2>
+                <div class="parents-content">
+                    <div class="parents-card">
+                        <h3>📚 Un Roman Pédagogique et Captivant</h3>
+                        <p>
+                            <strong>"Les Mystères de Port-Mystral"</strong> est bien plus qu'une simple histoire
+                            d'aventure.
+                            Ce roman jeunesse (9-14 ans) allie habilement fiction captivante et apprentissages
+                            scientifiques concrets.
+                        </p>
+
+                        <h4>Valeurs Éducatives :</h4>
+                        <ul class="parents-list">
+                            <li><strong>Sciences accessibles :</strong> Concepts de physique (viscosité, densité) et
+                                chimie (polymérisation) expliqués simplement</li>
+                            <li><strong>Démarche scientifique :</strong> Observation, hypothèses, expérimentation,
+                                conclusion</li>
+                            <li><strong>Conscience écologique :</strong> Sensibilisation à la pollution marine et ses
+                                conséquences</li>
+                            <li><strong>Esprit critique :</strong> Encouragement à questionner et chercher des solutions
+                            </li>
+                            <li><strong>Valeurs humaines :</strong> Amitié, courage, persévérance, travail d'équipe</li>
+                        </ul>
+
+                        <h4>Exploitation Pédagogique :</h4>
+                        <ul class="parents-list">
+                            <li>Parfait pour des projets interdisciplinaires (français, sciences, géographie)</li>
+                            <li>Activités expérimentales suggérées en fin de livre</li>
+                            <li>Questions de compréhension et de réflexion par chapitre</li>
+                            <li>Glossaire scientifique adapté au jeune public</li>
+                        </ul>
+
+                        <div class="parents-cta">
+                            <button class="btn btn-primary">Télécharger le guide pédagogique (PDF)</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Author Section -->
+        <section id="author" class="author-section">
+            <div class="container">
+                <h2 class="section-title">L'Autrice</h2>
+                <div class="author-card">
+                    <div class="author-avatar">
+                        <img src="author-photo.jpg" alt="Photo de Claire Océane, autrice du roman">
+                    </div>
+                    <div class="author-info">
+                        <h3 class="author-name">Claire Océane</h3>
+                        <p class="author-bio">
+                            Ancienne océanographe reconvertie en autrice jeunesse, Claire Océane a passé 15 ans à
+                            étudier
+                            les écosystèmes marins avant de décider de partager sa passion avec les jeunes lecteurs.
+                            Convaincue que la science peut être aussi captivante qu'un roman d'aventure, elle crée des
+                            histoires
+                            où mystère et apprentissage se mêlent naturellement.
+                        </p>
+                        <p class="author-bio">
+                            Basée en Bretagne, elle puise son inspiration dans les ports et les marées qu'elle observe
+                            quotidiennement.
+                            <em>"Les Mystères de Port-Mystral"</em> est son troisième roman, après le succès de
+                            <em>"L'Énigme du Phare"</em> et <em>"Les Gardiens des Abysses"</em>.
+                        </p>
+                        <div class="author-quote">
+                            <blockquote>
+                                "Je veux que chaque enfant qui lit mes livres se dise : 'Moi aussi, je peux être un
+                                scientifique !'
+                                La curiosité est le plus beau des super-pouvoirs."
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="cta" class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Prêt(e) à Plonger dans l'Aventure ?</h2>
+                    <p class="cta-text">
+                        Rejoins Léna, Théo et le Dr Archimède dans leur quête pour sauver Port-Mystral !
+                    </p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary btn-large">Commander le livre</button>
+                        <button class="btn btn-secondary btn-large">Lire le premier chapitre</button>
+                    </div>
+                    <div class="cta-badges">
+                        <span class="badge">📖 Disponible en librairie</span>
+                        <span class="badge">💻 Version numérique</span>
+                        <span class="badge">🎧 Livre audio</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Les Mystères de Port-Mystral</h4>
+                    <p>Un roman jeunesse captivant qui allie science, mystère et écologie.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">L'Histoire</a></li>
+                        <li><a href="#characters">Personnages</a></li>
+                        <li><a href="#extracts">Extraits</a></li>
+                        <li><a href="#author">L'Autrice</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Claire Océane - Tous droits réservés</p>
+                <p class="footer-credits">Illustrations : Studio AquaMarine | Design : WebOcean</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then((registration) => {
+                        console.log('✅ Service Worker enregistré avec succès:', registration.scope);
+                    })
+                    .catch((error) => {
+                        console.log('❌ Échec de l\'enregistrement du Service Worker:', error);
+                    });
+            });
+        }
+    </script>
+</body>
+
+</html>

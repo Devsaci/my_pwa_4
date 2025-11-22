@@ -1,0 +1,108 @@
+{
+  "name": "Les Mystères de Port-Mystral",
+  "short_name": "Port-Mystral",
+  "description": "Plonge dans l'aventure scientifique de Port-Mystral ! Un roman jeunesse captivant mêlant mystère maritime, science et écologie.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#FFF9F0",
+  "theme_color": "#E8A87C",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "fr",
+  "dir": "ltr",
+  "categories": [
+    "books",
+    "education",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "images/hero-image.jpg",
+      "sizes": "72x72",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "images/hero-image.jpg",
+      "sizes": "96x96",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "images/hero-image.jpg",
+      "sizes": "128x128",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "images/hero-image.jpg",
+      "sizes": "144x144",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "images/hero-image.jpg",
+      "sizes": "152x152",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "images/hero-image.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/hero-image.jpg",
+      "sizes": "384x384",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "images/hero-image.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot-mobile.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lire un extrait",
+      "short_name": "Extrait",
+      "description": "Découvre un extrait du roman",
+      "url": "/index.html#extracts",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Faire le quiz",
+      "short_name": "Quiz",
+      "description": "Quel héros es-tu ?",
+      "url": "/index.html#quiz",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

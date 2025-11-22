@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Icon Generator</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+        }
+
+        .icon-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #E8A87C, #C9A961);
+            border-radius: 20%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .icon-512 {
+            width: 512px;
+            height: 512px;
+            font-size: 280px;
+        }
+
+        .icon-192 {
+            width: 192px;
+            height: 192px;
+            font-size: 110px;
+        }
+
+        .icon-144 {
+            width: 144px;
+            height: 144px;
+            font-size: 80px;
+        }
+
+        .icon-96 {
+            width: 96px;
+            height: 96px;
+            font-size: 50px;
+        }
+
+        .icon-72 {
+            width: 72px;
+            height: 72px;
+            font-size: 38px;
+        }
+
+        .instructions {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #E8A87C;
+        }
+
+        code {
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="instructions">
+        <h1>🌊 Générateur d'Icônes PWA - Port-Mystral</h1>
+        <p><strong>Instructions :</strong></p>
+        <ol>
+            <li>Faites un clic droit sur chaque icône ci-dessous</li>
+            <li>Sélectionnez "Inspecter l'élément" (F12)</li>
+            <li>Dans DevTools, faites un clic droit sur l'élément <code>&lt;div class="icon..."&gt;</code></li>
+            <li>Sélectionnez "Capture node screenshot"</li>
+            <li>Sauvegardez l'image dans le dossier <code>icons/</code> avec le nom approprié</li>
+        </ol>
+        <p><strong>Alternative plus simple :</strong> Utilisez un outil en ligne comme <a href="https://favicon.io/"
+                target="_blank">favicon.io</a> ou <a href="https://realfavicongenerator.net/"
+                target="_blank">RealFaviconGenerator</a></p>
+    </div>
+
+    <div class="icon-container">
+        <div>
+            <div class="icon icon-512">🌊</div>
+            <p style="text-align: center; margin-top: 10px;">icon-512.png</p>
+        </div>
+
+        <div>
+            <div class="icon icon-192">🌊</div>
+            <p style="text-align: center; margin-top: 10px;">icon-192.png</p>
+        </div>
+
+        <div>
+            <div class="icon icon-144">🌊</div>
+            <p style="text-align: center; margin-top: 10px;">icon-144.png</p>
+        </div>
+
+        <div>
+            <div class="icon icon-96">🌊</div>
+            <p style="text-align: center; margin-top: 10px;">icon-96.png</p>
+        </div>
+
+        <div>
+            <div class="icon icon-72">🌊</div>
+            <p style="text-align: center; margin-top: 10px;">icon-72.png</p>
+        </div>
+    </div>
+
+    <div class="instructions" style="margin-top: 30px;">
+        <h2>📝 Commande NPM Alternative (Recommandée)</h2>
+        <p>Si vous avez Node.js installé, utilisez cette commande pour générer automatiquement toutes les icônes :</p>
+        <pre style="background: #2d2d2d; color: #f8f8f8; padding: 15px; border-radius: 5px; overflow-x: auto;">
+# Créez d'abord une icône source simple (512x512)
+# Puis exécutez :
+npx pwa-asset-generator icons/icon-512.png icons/ --icon-only --background "#E8A87C"
+        </pre>
+    </div>
+</body>
+
+</html>
